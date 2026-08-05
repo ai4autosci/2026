@@ -211,11 +211,6 @@
     font-size: 15px;
     color: white;
   }
-  .date-tbd {
-    font-size: 13px;
-    color: rgba(255,255,255,0.7);
-    font-style: italic;
-  }
 
   /* MAIN LAYOUT */
   .page-wrap {
@@ -434,6 +429,12 @@
     border: none;
   }
   .btn-white:hover { opacity: 0.92; }
+  .btn-white-disabled {
+    background: rgba(255,255,255,0.25);
+    color: rgba(255,255,255,0.6);
+    border: 1.5px solid rgba(255,255,255,0.2);
+    cursor: default;
+  }
   .btn-outline-white {
     background: transparent;
     border: 1.5px solid rgba(255,255,255,0.5);
@@ -542,19 +543,19 @@
   <div class="dates-bar-inner">
     <div class="date-item">
       <div class="date-label">Paper Submission</div>
-      <div class="date-value date-tbd">TBD</div>
+      <div class="date-value">October 31, 2026</div>
     </div>
     <div class="date-item">
       <div class="date-label">Notification of Acceptance</div>
-      <div class="date-value date-tbd">TBD</div>
+      <div class="date-value">November 21, 2026</div>
     </div>
     <div class="date-item">
       <div class="date-label">Camera-Ready Deadline</div>
-      <div class="date-value date-tbd">TBD</div>
+      <div class="date-value">November 28, 2026</div>
     </div>
     <div class="date-item">
       <div class="date-label">Workshop Date</div>
-      <div class="date-value date-tbd">TBD — IEEE BigData 2026</div>
+      <div class="date-value" style="font-size:13px; color:rgba(255,255,255,0.7); font-style:italic;">TBD</div>
     </div>
   </div>
 </div>
@@ -644,7 +645,6 @@
       <h2>Distinguished speakers</h2>
       <p style="margin-bottom:2rem; max-width:600px;">Speaker announcements coming soon. We are assembling an outstanding lineup of researchers spanning experimental physics, machine learning, autonomous laboratories, and materials science.</p>
       <div class="speakers-grid">
-
         <div class="speaker-card">
           <div class="speaker-avatar">?</div>
           <h3>Speaker TBA</h3>
@@ -699,7 +699,6 @@
           <p>Institution TBA</p>
           <span class="speaker-invited">To Be Announced</span>
         </div>
-
       </div>
     </div>
   </section>
@@ -712,8 +711,10 @@
           <div class="section-label" style="color:rgba(255,255,255,0.45);">Paper Submission</div>
           <h2>Submit your work</h2>
           <p>We welcome original research papers on all aspects of AI for autonomous experimental science. Submission details and the portal link will be announced shortly. Papers should follow the IEEE BigData 2026 formatting guidelines.</p>
-          <a href="#" class="btn btn-white" style="margin-top:1.5rem; display:inline-flex; opacity:0.7; cursor:default;">Submission Portal (Coming Soon)</a>
-          <a href="mailto:evangelos.papalexakis@ucr.edu" class="btn btn-outline-white">Contact Organizers</a>
+          <div style="display:flex; flex-wrap:wrap; gap:0.75rem; margin-top:1.5rem; align-items:center;">
+            <a href="https://wi-lab.com/cyberchair/2026/bigdata26/scripts/submit.php?subarea=S43" target="_blank" rel="noopener" class="btn btn-white">Submission Portal →</a>
+            <a href="mailto:evangelos.papalexakis@ucr.edu" class="btn btn-outline-white" style="margin-top:0;">Contact Organizers</a>
+          </div>
         </div>
         <div style="min-width:200px;">
           <div style="background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.15); border-radius:8px; padding:1.25rem 1.5rem;">
