@@ -470,6 +470,96 @@
     opacity: 0.4;
   }
 
+  /* SCHEDULE */
+  .schedule-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-bottom: 2.5rem;
+  }
+  .schedule-meta-item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 14px;
+    color: var(--ink-muted);
+  }
+  .schedule-meta-item strong { color: var(--ink); font-weight: 500; }
+  .schedule-block {
+    margin-bottom: 2.5rem;
+  }
+  .schedule-block-title {
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: rgba(26,58,107,0.07);
+    display: inline-block;
+    padding: 0.3rem 0.85rem;
+    border-radius: 100px;
+    margin-bottom: 1rem;
+  }
+  .schedule-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+  }
+  .schedule-table tr {
+    border-bottom: 1px solid var(--rule);
+  }
+  .schedule-table tr:last-child { border-bottom: none; }
+  .schedule-table td {
+    padding: 0.85rem 0.75rem;
+    vertical-align: top;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+  .schedule-table td:first-child {
+    white-space: nowrap;
+    font-size: 13px;
+    color: var(--ink-faint);
+    font-weight: 500;
+    width: 140px;
+    padding-right: 1.5rem;
+  }
+  .schedule-table .event-title {
+    color: var(--ink);
+    font-weight: 500;
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+  .schedule-table .event-authors {
+    font-size: 12.5px;
+    color: var(--ink-faint);
+    line-height: 1.5;
+  }
+  .schedule-table .event-paper {
+    font-size: 13px;
+    color: var(--ink-muted);
+    font-style: italic;
+    margin-top: 0.15rem;
+    display: block;
+  }
+  .schedule-break {
+    background: var(--paper-alt);
+  }
+  .schedule-break td { color: var(--ink-faint); font-style: italic; }
+  .schedule-keynote td:first-child { color: var(--accent); }
+  .keynote-badge {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent-warm);
+    background: rgba(184,92,0,0.08);
+    padding: 0.1rem 0.5rem;
+    border-radius: 100px;
+    margin-left: 0.5rem;
+    vertical-align: middle;
+  }
+
   /* FOOTER */
   footer {
     background: var(--ink);
@@ -518,6 +608,7 @@
       <li><a href="#topics">Topics</a></li>
       <li><a href="#speakers">Speakers</a></li>
       <li><a href="#dates">Dates</a></li>
+      <li><a href="#schedule">Schedule</a></li>
       <li><a href="#submission">Submit</a></li>
       <li><a href="#organizers">Organizers</a></li>
     </ul>
@@ -555,7 +646,7 @@
     </div>
     <div class="date-item">
       <div class="date-label">Workshop Date</div>
-      <div class="date-value" style="font-size:13px; color:rgba(255,255,255,0.7); font-style:italic;">Dec 15 2026</div>
+      <div class="date-value">December 15, 2026</div>
     </div>
   </div>
 </div>
@@ -700,6 +791,85 @@
           <span class="speaker-invited">To Be Announced</span>
         </div>
       </div>
+    </div>
+  </section>
+
+  <!-- SCHEDULE -->
+  <section id="schedule">
+    <div class="page-wrap">
+      <div class="section-label">Workshop Schedule</div>
+      <h2>Program — December 15, 2026</h2>
+      <div class="schedule-meta">
+        <div class="schedule-meta-item">🕙 <strong>10:15 am – 12:30 pm</strong></div>
+        <div class="schedule-meta-item">📍 <strong>Room:</strong> Laveen B</div>
+      </div>
+
+      <!-- Session 1 -->
+      <div class="schedule-block">
+        <div class="schedule-block-title">Session 1 · 10:15 – 10:51</div>
+        <table class="schedule-table">
+          <tr>
+            <td>10:15 – 10:16</td>
+            <td><span class="event-title">Opening Remarks</span></td>
+          </tr>
+          <tr>
+            <td>10:16 – 10:26</td>
+            <td>
+              <span class="event-title">Spotlight Paper Talk <span style="font-weight:400; color:var(--ink-faint);">(10 min)</span></span>
+              <span class="event-paper">Autonomous Experimental Control of Lasers with Multimodal Surrogate Models for High-Repetition-Rate High-Energy-Density Applications</span>
+              <span class="event-authors">Abhik Sarkar, Vivek Narayanaswamy, Blagoje Djordjevic, Sandrine Herriot, Doug Keebaugh, Efrain Reyes, Cuyler Beatty, Sheng Jiang, Matthew Hill, Emily Link, Patrick Poole, Peer-Timo Bremer, G. Jackson Williams, Tammy Ma, and Derek Mariscal</span>
+            </td>
+          </tr>
+          <tr class="schedule-keynote">
+            <td>10:26 – 10:51</td>
+            <td>
+              <span class="event-title">Keynote Talk <span class="keynote-badge">Keynote</span></span>
+              <span class="event-paper">Daniel Ratner — Jefferson Lab <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+            </td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Coffee Break -->
+      <div class="schedule-block">
+        <div class="schedule-block-title">Break · 10:51 – 11:15</div>
+        <table class="schedule-table">
+          <tr class="schedule-break">
+            <td>10:51 – 11:15</td>
+            <td>Coffee Break &amp; Poster Session setup</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- Session 2 -->
+      <div class="schedule-block">
+        <div class="schedule-block-title">Session 2 · 11:15 – 12:30</div>
+        <table class="schedule-table">
+          <tr>
+            <td>11:15 – 11:40</td>
+            <td>
+              <span class="event-title">Short Talks <span style="font-weight:400; color:var(--ink-faint);">(5 papers, 4 min + 1 min Q&amp;A each)</span></span>
+              <span class="event-paper">Luxin Zhang — <em>When One Null Is Not Enough: Auditing Single-Measurement Falsification in Autonomous Labs</em></span>
+              <span class="event-paper">Qinwen Ge, Tina Memarnishvili, and Tyler Derr — <em>How Humans Search the Scientific Landscape: Exploration, Impact, and Lessons for Autonomous AI Scientists</em></span>
+              <span class="event-paper">Tousif Islam and Digvijay Wadekar — <em>Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction</em></span>
+              <span class="event-paper">Giuliano Lorenzoni, Paulo Alencar, and Donald Cowan — <em>When Scientific Guidance Goes Wrong: Robustness of Automated LLM-Based Experimental Design Generation in Software Engineering Research</em></span>
+              <span class="event-paper">Mithilesh Gollapelli, Roberto Herrera, Upasana Roy, Tanu Malik, Konstantina Sokratous, Minh Phan, and Clintin Stober — <em>Auditing Amortized Bayesian Inference for Autonomous Neutron Reflectometry</em></span>
+            </td>
+          </tr>
+          <tr class="schedule-keynote">
+            <td>11:40 – 12:05</td>
+            <td>
+              <span class="event-title">Remote Keynote Talk <span class="keynote-badge">Keynote</span></span>
+              <span class="event-paper">Chandan Reddy — Virginia Tech <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+            </td>
+          </tr>
+          <tr>
+            <td>12:05 – 12:30</td>
+            <td><span class="event-title">Closing Remarks &amp; Poster Session</span></td>
+          </tr>
+        </table>
+      </div>
+
     </div>
   </section>
 
