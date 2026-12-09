@@ -546,6 +546,53 @@
   }
   .schedule-break td { color: var(--ink-faint); font-style: italic; }
   .schedule-keynote td:first-child { color: var(--accent); }
+  .keynote-title {
+    display: block;
+    font-family: var(--serif);
+    font-size: 17px;
+    color: var(--ink);
+    line-height: 1.35;
+    margin: 0.35rem 0 0.15rem;
+  }
+  .keynote-details {
+    margin-top: 0.75rem;
+    border: 1px solid var(--rule);
+    border-radius: 8px;
+    background: white;
+  }
+  .keynote-details summary {
+    cursor: pointer;
+    padding: 0.6rem 1rem;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--accent);
+    list-style: none;
+  }
+  .keynote-details summary::-webkit-details-marker { display: none; }
+  .keynote-details summary::before {
+    content: '+';
+    display: inline-block;
+    width: 1.1em;
+    font-weight: 500;
+  }
+  .keynote-details[open] summary::before { content: '\2212'; }
+  .keynote-details-body {
+    padding: 0 1rem 1rem;
+    border-top: 1px solid var(--rule);
+  }
+  .keynote-details-body h4 {
+    font-size: 10.5px;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--ink-faint);
+    margin: 1rem 0 0.35rem;
+  }
+  .keynote-details-body p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink-muted);
+  }
   .keynote-badge {
     display: inline-block;
     font-size: 10px;
@@ -824,7 +871,17 @@
             <td>10:26 – 10:51</td>
             <td>
               <span class="event-title">Keynote Talk <span class="keynote-badge">Keynote</span></span>
-              <span class="event-paper">Daniel Ratner — Jefferson Lab <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+              <span class="event-paper" style="font-style:normal;">Daniel Ratner — Jefferson Lab <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+              <span class="keynote-title">Autonomous science at the DOE’s large-scale facilities</span>
+              <details class="keynote-details">
+                <summary>Abstract &amp; bio</summary>
+                <div class="keynote-details-body">
+                  <h4>Abstract</h4>
+                  <p>The DOE’s latest generation of scientific facilities — from X-ray sources to colliders to observatories — are capable of acquiring data at astonishing rates, with the latest generation of photon sources reaching data rates above a TB/second. However, scientific discovery will lag the raw data rates if the acquisition is limited by human-scale analysis and decision making. I will discuss the prospect for AI-driven scientific discovery at the DOE, both operation of facilities and science discovery, with example applications for particle accelerators, materials science, and cosmology. I will also discuss progress toward incorporating reasoning models directly into operation of scientific facilities.</p>
+                  <h4>Bio</h4>
+                  <p>Daniel Ratner is a senior staff scientist and Jefferson Professor at the Thomas Jefferson National Accelerator Facility (JLab), and is the interim deputy director for the Models Consortium and the Models pillar co-lead within the Genesis Mission. Prior to joining JLab, he earned his PhD in accelerator physics at Stanford and SLAC National Accelerator Laboratory, working on commissioning of the world’s first X-ray laser, and inventing the steady-state microbunching EUV source for lithography and the microbunching cooling method for hadron beams. In 2015 he founded SLAC’s program in AI for particle accelerators, and subsequently founded and led SLAC’s lab-wide AI-for-science program from 2019-2026, working on domains ranging from high-energy physics to materials science to drug discovery. Before arriving at Stanford he worked at NYC’s MoMA using x-ray and optical methods to support art conservation.</p>
+                </div>
+              </details>
             </td>
           </tr>
         </table>
@@ -860,7 +917,17 @@
             <td>11:40 – 12:05</td>
             <td>
               <span class="event-title">Remote Keynote Talk <span class="keynote-badge">Keynote</span></span>
-              <span class="event-paper">Chandan Reddy — Virginia Tech <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+              <span class="event-paper" style="font-style:normal;">Chandan Reddy — Virginia Tech <span style="font-weight:400; color:var(--ink-faint);">(23 min + 2 min Q&amp;A)</span></span>
+              <span class="keynote-title">Closed-Loop Scientific Discovery with LLM Agents: From Competing Hypotheses to Informative Experiments</span>
+              <details class="keynote-details">
+                <summary>Abstract &amp; bio</summary>
+                <div class="keynote-details-body">
+                  <h4>Abstract</h4>
+                  <p>Recent advances in self-driving laboratories have demonstrated the potential of AI to automate experimental workflows and accelerate scientific research. However, much of this progress has focused on optimizing target properties or reducing predictive uncertainty, while the formulation, testing, and revision of scientific hypotheses often remain human-driven. Scientific discovery presents a fundamentally different challenge: multiple mechanisms may explain the available observations equally well, and identifying the underlying mechanism requires carefully designed experiments that distinguish competing explanations. This talk explores how large language models (LLMs) can serve as scientific reasoning components within autonomous experimental systems, coupling hypothesis generation with active experimentation under limited experimental budgets. I will present two recently developed frameworks, LLM-AutoSciLab and LLM-ACES (both NeurIPS 2026), that enable the hypothesis space and acquired experimental data to evolve together. LLM-AutoSciLab integrates scientific hypothesis generation, disagreement-driven experiment selection, mechanism refinement, and memory of accumulated evidence. Through examples in enzyme kinetics and gene-regulatory networks, I will illustrate how LLM agents can identify relevant variables, select informative experimental conditions and interventions, and recover interpretable scientific mechanisms. LLM-ACES extends this paradigm to dynamical systems by combining LLM-guided construction of symbolic search spaces with numerical equation discovery and adaptive trajectory acquisition. Across several benchmarks, these frameworks demonstrate improved mechanism recovery, generalization, and sample efficiency compared with existing discovery methods. The broader vision is to move beyond autonomous systems that primarily optimize predefined objectives toward systems that formulate, test, and refine scientific explanations, maximizing the scientific knowledge gained from each experiment.</p>
+                  <h4>Bio</h4>
+                  <p>Chandan Reddy is a Professor in the Department of Computer Science at Virginia Tech. He received his Ph.D. from Cornell University and his M.S. from Michigan State University. His primary research interests are Generative AI and Trustworthy Machine Learning, aimed at creating robust, fair, and explainable models for Scientific Discovery and Real-World Impact. Dr. Reddy’s research has been funded by organizations such as the NSF, NIH, DOE, DOT, and various industries. He has authored over 200 peer-reviewed articles in leading conferences and journals. He received several awards for his research work including the Best Application Paper Award at the ACM SIGKDD conference in 2010, the Best Poster Award at the IEEE VAST conference in 2014, and the Best Student Paper Award at the IEEE ICDM conference in 2016. He was also a finalist in the INFORMS Franz Edelman Award Competition in 2011. He serves (or has served) on the editorial boards of journals such as ACM TKDD, ACM TIST, NPJ AI, and IEEE Big Data. He is a Senior Member of the IEEE and a Distinguished Member of the ACM. More information about his work is available at <a href="https://creddy.net" target="_blank" rel="noopener" style="color:var(--accent);">https://creddy.net</a>.</p>
+                </div>
+              </details>
             </td>
           </tr>
           <tr>
